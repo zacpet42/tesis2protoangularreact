@@ -1,0 +1,98 @@
+.control-panel {
+  position: sticky;
+  top: 18px;
+  border: 1px solid #d9e4e8;
+  border-radius: 8px;
+  padding: 18px;
+  background: #fff;
+}
+
+.control-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e4ecef;
+}
+
+.control-head span {
+  color: #71858c;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.control-head h2 {
+  margin: 3px 0 0;
+  color: #163841;
+  font-size: 18px;
+}
+
+.control-head > strong {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  place-items: center;
+  background: #e6f5f1;
+  color: #087f6d;
+}
+
+.citas-list {
+  display: grid;
+}
+
+.citas-list article {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid #e4ecef;
+}
+
+.citas-list span,
+.citas-list p {
+  color: #71858c;
+  font-size: 12px;
+}
+
+.citas-list h3 {
+  margin: 3px 0;
+  color: #263f47;
+  font-size: 15px;
+}
+
+.citas-list p {
+  margin: 0;
+}
+
+.citas-list button {
+  border: 0;
+  padding: 6px;
+  background: transparent;
+  color: #b23b3b;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.confirm-button {
+  width: 100%;
+  margin-top: 18px;
+  border: 0;
+  border-radius: 6px;
+  padding: 11px 14px;
+  background: #163841;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.empty-state {
+  padding: 30px 8px 12px;
+  color: #71858c;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: center;
+}

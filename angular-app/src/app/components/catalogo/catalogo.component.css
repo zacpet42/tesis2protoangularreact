@@ -1,0 +1,100 @@
+.catalogo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.servicio-card {
+  border: 1px solid #d9e4e8;
+  border-radius: 8px;
+  padding: 18px;
+  background: #fff;
+}
+
+.servicio-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #587079;
+  font-size: 13px;
+}
+
+.servicio-head strong {
+  color: #087f6d;
+  white-space: nowrap;
+}
+
+h3 {
+  margin: 14px 0 4px;
+  color: #163841;
+  font-size: 18px;
+}
+
+p {
+  margin: 0;
+  color: #60747b;
+  font-size: 14px;
+}
+
+dl {
+  display: grid;
+  gap: 8px;
+  margin: 18px 0;
+}
+
+dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+dt {
+  color: #71858c;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+dd {
+  margin: 0;
+  color: #263f47;
+  font-size: 13px;
+  text-align: right;
+}
+
+button {
+  width: 100%;
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 14px;
+  background: #087f6d;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #066a5b;
+}
+
+button:disabled {
+  background: #dbe5e7;
+  color: #63777d;
+  cursor: default;
+}
+
+.empty-state {
+  grid-column: 1 / -1;
+  padding: 28px;
+  border: 1px dashed #bccdd2;
+  border-radius: 8px;
+  color: #60747b;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .catalogo-grid {
+    grid-template-columns: 1fr;
+  }
+}

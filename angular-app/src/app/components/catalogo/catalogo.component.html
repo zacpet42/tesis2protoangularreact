@@ -1,0 +1,31 @@
+<div class="catalogo-grid">
+  @for (item of listaProductos; track item.id) {
+    <article class="servicio-card">
+      <div class="servicio-head">
+        <span>{{ item.fecha }} · {{ item.hora }}</span>
+        <strong>{{ item.cupos }} cupos</strong>
+      </div>
+      <h3>{{ item.nombre }}</h3>
+      <p>{{ item.descripcion }}</p>
+      <dl>
+        <div>
+          <dt>Profesional</dt>
+          <dd>{{ item.medico }}</dd>
+        </div>
+        <div>
+          <dt>Ubicación</dt>
+          <dd>{{ item.consultorio }}</dd>
+        </div>
+      </dl>
+      <button
+        type="button"
+        [disabled]="estaSeleccionado(item.id)"
+        (click)="agregarCarrito(item)"
+      >
+        {{ estaSeleccionado(item.id) ? 'Agregada' : 'Agregar cita' }}
+      </button>
+    </article>
+  } @empty {
+    <div class="empty-state">No se encontraron especialidades.</div>
+  }
+</div>

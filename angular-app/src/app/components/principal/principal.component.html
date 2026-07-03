@@ -1,0 +1,38 @@
+<main class="agenda-shell" [class.embedded]="isEmbedded">
+  <header class="agenda-header">
+    <div>
+      <span>Hospital Essalud Servicio Callao 2026</span>
+      <h1>Agenda de especialidades</h1>
+      <p>Consulta disponibilidad y administra las citas médicas.</p>
+    </div>
+    <label class="search-box">
+      <span>Buscar</span>
+      <input
+        type="search"
+        [(ngModel)]="busqueda"
+        placeholder="Especialidad o profesional"
+      />
+    </label>
+  </header>
+
+  <div class="agenda-layout">
+    <section>
+      <div class="section-title">
+        <h2>Disponibilidad</h2>
+        <span>{{ productosFiltrados.length }} resultados</span>
+      </div>
+      <app-catalogo
+        [listaProductos]="productosFiltrados"
+        [seleccionados]="idsSeleccionados"
+        (productoEnvia)="agregarCarrito($event)"
+      />
+    </section>
+
+    <app-carrito
+      [productosCarrito]="productosCarrito"
+      [confirmadas]="confirmadas"
+      (idEnvia)="eliminarItemCarrito($event)"
+      (confirmarEnvia)="confirmarCitas()"
+    />
+  </div>
+</main>

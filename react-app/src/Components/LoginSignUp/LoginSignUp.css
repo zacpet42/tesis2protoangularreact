@@ -1,0 +1,136 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    margin: 8vh auto;
+    width: min(90vw, 600px);
+    background: white;
+    padding-bottom: 30px;
+    border-radius: 8px;
+    box-shadow: 0 20px 60px rgba(16, 32, 51, 0.16);
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    width: 100%;
+    margin-top: 54px;
+}
+
+.text{
+    color:aqua;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.underline{
+    width: 61px;
+    height: 6px;
+    background: aqua;
+    border-radius: 9px;
+}
+
+.inputs{
+    margin-top: 55px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.input{
+    display: flex;
+    align-items: center;
+    margin: auto;
+    width: min(80%, 480px);
+    height: 80px;
+    background: #eaeaea;
+    border-radius: 6px;
+}
+
+.input img{
+    margin: 0px 30px;
+}
+
+.input input{
+    height: 50px;
+    width: 100%;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #797979;
+    font-size: 19px;
+}
+
+.forgot-password{
+    width: min(80%, 480px);
+    margin: 27px auto 0;
+    color:#797979;
+    font-size: 18px;
+}
+
+.forgot-password span{
+    color: rgb(19, 163, 220);
+    cursor: pointer;
+}
+
+.submit-container{
+    display: flex;
+    gap: 30px;
+    margin: 60px auto;
+}
+
+.submit{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    height: 59px;
+    color: #fff;
+    border: 0;
+    background: rgb(12, 118, 160);
+    border-radius: 50px;
+    font-size: 19px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.gray{
+    background: #eaeaea;
+    color: #676767;
+}
+
+@media (max-width: 620px) {
+    .container {
+        margin: 24px auto;
+    }
+
+    .header {
+        margin-top: 36px;
+    }
+
+    .text {
+        font-size: 40px;
+    }
+
+    .input {
+        width: 86%;
+        height: 68px;
+    }
+
+    .input img {
+        margin: 0 18px;
+    }
+
+    .submit-container {
+        width: 86%;
+        flex-direction: column;
+        gap: 14px;
+        margin: 38px auto;
+    }
+
+    .submit {
+        width: 100%;
+    }
+}

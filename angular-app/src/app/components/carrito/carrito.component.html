@@ -1,0 +1,38 @@
+<section class="control-panel">
+  <div class="control-head">
+    <div>
+      <span>Control de atención</span>
+      <h2>Citas seleccionadas</h2>
+    </div>
+    <strong>{{ productosCarrito.length }}</strong>
+  </div>
+
+  @if (productosCarrito.length) {
+    <div class="citas-list">
+      @for (item of productosCarrito; track item.producto.id) {
+        <article>
+          <div>
+            <span>{{ item.producto.fecha }} · {{ item.producto.hora }}</span>
+            <h3>{{ item.producto.nombre }}</h3>
+            <p>{{ item.producto.medico }}</p>
+          </div>
+          <button
+            type="button"
+            aria-label="Eliminar cita"
+            title="Eliminar cita"
+            (click)="eliminarItemCarrito(item.producto.id)"
+          >
+            Eliminar
+          </button>
+        </article>
+      }
+    </div>
+    <button class="confirm-button" type="button" (click)="confirmar()">
+      {{ confirmadas ? 'Citas confirmadas' : 'Confirmar citas' }}
+    </button>
+  } @else {
+    <div class="empty-state">
+      Selecciona una especialidad para agregarla al control de citas.
+    </div>
+  }
+</section>

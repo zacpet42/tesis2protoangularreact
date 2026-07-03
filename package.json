@@ -1,0 +1,12 @@
+{
+  "name": "react-angular-hospital",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "npm ci --prefix react-app && npm ci --prefix angular-app",
+    "start": "node scripts/start.js",
+    "build": "npm run build --prefix react-app && npm run build --prefix angular-app",
+    "test:react": "npm test --prefix react-app -- --watchAll=false",
+    "test:angular": "npm test --prefix angular-app -- --watch=false --browsers=ChromeHeadless"
+  }
+}
